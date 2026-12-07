@@ -1,5 +1,6 @@
-# gocon360max2
-Telemetry overlay for GoPro 360 Max2 video footage. 
+# GoCon360Max2
+
+Telemetry overlay for GoPro 360 Max2 video footage. Assumes bike mounted camera. Requires `ffmpeg` for video processing.
 
 ![A screenshot of GoPro 360 Max2 video with telemetry overlay](screenshot.png)
 
@@ -11,4 +12,4 @@ Sample use:
     -ss 14:14 \
     -to 16:22 \
     -o out.mp4 \
-    -vf "scale=in_range=pc:out_range=pc,format=gbrp16le,lut3d=file=GoPro_MAX2_GP-Log_to_Rec.709_Natural_33.cube,scale=in_range=pc:out_range=tv,format=yuv420p,fps=30"
+    -vf "lut3d=file=GoPro_MAX2_GP-Log_to_Rec.709_Natural_33.cube"
