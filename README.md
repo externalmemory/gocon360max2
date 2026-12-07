@@ -1,5 +1,9 @@
 # gocon360max2
-Telemetry overlay for GoPro 360 Max2 video footage. Sample use:
+Telemetry overlay for GoPro 360 Max2 video footage. 
+
+![A screenshot of GoPro 360 Max2 video with telemetry overlay](screenshot.png)
+
+Sample use:
 
     # pip install opencv-python
     python3 gauge_overlay.py GS010219_1796595645716.mp4 \
